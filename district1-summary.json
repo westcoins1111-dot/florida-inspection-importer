@@ -1,0 +1,31 @@
+{
+  "source_sha256": "6d3c3db51de5700830155fb6d52a1c1ccdab6e40ce7cd0152299036e9471e322",
+  "first_visit_date": "2026-07-01",
+  "last_visit_date": "2026-12-12",
+  "district": {
+    "visits": 11512,
+    "inspections": 9826,
+    "initial_visits": 9578,
+    "callback_visits": 1934,
+    "callback_share_pct": 16.8,
+    "inspections_without_initial_in_extract": 248
+  },
+  "counties": {
+    "Dade": {
+      "visits": 10681,
+      "inspections": 9101,
+      "initial_visits": 8873,
+      "callback_visits": 1808,
+      "callback_share_pct": 16.93,
+      "inspections_without_initial_in_extract": 228
+    },
+    "Monroe": {
+      "visits": 831,
+      "inspections": 725,
+      "initial_visits": 705,
+      "callback_visits": 126,
+      "callback_share_pct": 15.16,
+      "inspections_without_initial_in_extract": 20
+    }
+  }
+}
